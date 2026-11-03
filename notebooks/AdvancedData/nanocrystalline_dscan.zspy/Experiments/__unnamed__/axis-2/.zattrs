@@ -1,0 +1,8 @@
+{
+    "_type": "UniformDataAxis",
+    "is_binned": false,
+    "navigate": false,
+    "offset": 16.5,
+    "scale": 2.0,
+    "size": 112
+}

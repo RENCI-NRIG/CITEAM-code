@@ -1,0 +1,6 @@
+{
+    "hyperspy_version": "1.7.1.dev0",
+    "io_plugin": "hyperspy.io_plugins.zspy",
+    "operation": "load",
+    "timestamp": "2022-11-09T12:38:04.984377+01:00"
+}
